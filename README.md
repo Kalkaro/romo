@@ -23,7 +23,7 @@ nix run
 From another directory:
 
 ```sh
-nix run /path/to/romo
+nix run github:Kalkaro/romo
 ```
 
 Open a saved board:
